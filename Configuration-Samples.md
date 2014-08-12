@@ -1,4 +1,4 @@
-# Configuration Samples
+# Sample Configs Organized by Vehicle
 
 
 ## Share your config!
