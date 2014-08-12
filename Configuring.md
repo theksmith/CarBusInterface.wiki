@@ -39,7 +39,7 @@ Tips:
 
 * For the simplest systems, your final command will likely be one to monitor any messages sent *to* a specific ID (ATMR##) or all messages sent *from* a specific ID (ATMT##). You can also monitor all bus messages with ATMA, but that will likely affect performance. Note that most newer vehicles are using CAN BUS protocols which are more complex. For those vehicles you'll likely need to set additional filters and/or even change the ID of the OBD2 adapter.
 
-For more information on connecting to your specific vehicle, see this article: [a complete guide to hacking your vehicle bus on the cheap & easy – part 1 (hardware interface)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-1/)
+For more information on connecting to your specific vehicle, see this article: [...guide to hacking your vehicle bus ... part 1 (hardware interface)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-1/)
 
 
 ## Car Interface Monitors
