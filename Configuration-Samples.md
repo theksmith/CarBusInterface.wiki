@@ -25,6 +25,6 @@
  `3D 11 02 00 76 | false | 120 | 60 | 0 | 0 | *VOLUME=DOWN | `
 
 
-## Please add your own setup here...
+## Please share your config...
 
-Please edit this wiki page to share you own successful configuration here!
+Please edit this wiki page to list you own successful configuration here!
