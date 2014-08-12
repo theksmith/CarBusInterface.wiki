@@ -77,4 +77,9 @@ The idea behind the next few *Group Time* values is that bus messages often repe
 
  * `*VOLUME_HIDDEN=UP` or `*VOLUME_HIDDEN=DOWN` - Same as above but does not show the volume slider dialog during the change.
 
- * `*MEDIA_BUTTON=`  - Attempts to simulate a hardware media button without requiring _root_ privileges. This may not always work as intended, if you have root access then just use `*BUTTON_ROOT=` instead. Specify which button using one of the [Android KEYCODE_MEDIA_*](http://developer.android.com/reference/android/view/KeyEvent.html) strings. Example: `*MEDIA_BUTTON=KEYCODE_MEDIA_PLAY_PAUSE`
+ * `*MEDIA_BUTTON=` - Attempts to simulate a hardware media button without requiring _root_ privileges. This may not always work as intended, if you have root access then just use `*BUTTON_ROOT=` instead. Specify which button using one of the [Android KEYCODE_MEDIA_* constants](http://developer.android.com/reference/android/view/KeyEvent.html) strings after the equal sign. Example: `*MEDIA_BUTTON=KEYCODE_MEDIA_PLAY_PAUSE`
+
+ * `*BUTTON_ROOT=` - Attempts to simulate a hardware button but requires _root_ privileges. Specify any button using one of the [Android KEYCODE_*](http://developer.android.com/reference/android/view/KeyEvent.html) strings after the equal sign. Example: `*BUTTON_ROOT=KEYCODE_HOME`
+
+ * `*INTENT=` - Sends a basic implicit intent. This is often used for things like "call this number" or "open this URL". The Android system will usually respond with the appropriate app or an app-chooser dialog. Specify the intent after the equal sign as the _value_ of any [Android ACTION_* constant](http://developer.android.com/reference/android/content/Intent.html). Optionally specify URI data to pass with the intent by appending a double asterisk `**` and then the data. Example: `*INTENT=android.intent.action.VIEW**http://google.com`
+
