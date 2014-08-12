@@ -89,4 +89,4 @@ The idea behind the next few **Group Time** values is that bus messages often re
 
 
 
-_*Be sure to check out the [[Configuration Samples page|Configuration-Samples]] for ideas and to share your own config!*_
+*_Be sure to check out the [[Configuration Samples page|Configuration-Samples]] for ideas and to share your own config!_*
