@@ -85,4 +85,4 @@ The idea behind the next few *Group Time* values is that bus messages often repe
 
  * `*TASKER=` - Attempts to execute a [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) task. Specify the task name after the equal sign. Optionally specify an additional value to pass to the task by appending a double asterisk `**` and then the value. You can specify as many values as needed by adding more double asterisks `**` and values. Within the Tasker task the values will appear as local variables %par1, %par2, etc. Example: `*TASKER=Play a playlist**Dubstep Mixes**004`
 
- * `any shell command` - Any text that doesn't start with one of the above tokens will will be executed as a shell command. If your command requires root privileges the simply prefix it with `su -c `. Example: `su -c am start -a android.intent.action.MAIN -n com.android.settings.Settings`
+ * `any shell command` - Any text that doesn't start with one of the above tokens will will be executed as a shell command. If your command requires root privileges the simply prefix it with `su -c `. Example: `su -c am start -n com.android.settings/com.android.settings.Settings`
