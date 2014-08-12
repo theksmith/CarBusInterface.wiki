@@ -77,4 +77,4 @@ The idea behind the next few *Group Time* values is that bus messages often repe
 
  * `*VOLUME_HIDDEN=UP` or `*VOLUME_HIDDEN=DOWN` - Same as above but does not show the volume slider dialog during the change.
 
- * `*MEDIA_BUTTON=` - Attempts to simulate a hardware media button without requiring _root_ privileges. This may not always work as intended, if you have root access then just use `*BUTTON_ROOT=` instead. Specify which button using one of the KEYCODE_MEDIA_* strings ([see this page](http://developer.android.com/reference/android/view/KeyEvent.html)). Example: `*MEDIA_BUTTON=KEYCODE_MEDIA_PLAY_PAUSE`
+ * `*MEDIA_BUTTON=`: Attempts to simulate a hardware media button without requiring _root_ privileges. This may not always work as intended, if you have root access then just use `*BUTTON_ROOT=` instead. Specify which button using one of the [Android KEYCODE_MEDIA_*](http://developer.android.com/reference/android/view/KeyEvent.html) strings. Example: `*MEDIA_BUTTON=KEYCODE_MEDIA_PLAY_PAUSE`
