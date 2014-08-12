@@ -65,7 +65,7 @@ The idea behind the next few **Group Time** values is that bus messages often re
 
 * **Short Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a _short_ event. Each time a _short_ event is encountered, the **Short Group Action** will be taken.
 
-* **Long Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a _long_ event. Each time a _long_ event is encountered, the *Long Group Action* will be taken.
+* **Long Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a _long_ event. Each time a _long_ event is encountered, the **Long Group Action** will be taken.
 
 * **Long Group Watch Time:** Should be zero if not using _long_ events, or else a positive integer greater than the **Long Group Time** value. This is the maximum time in milliseconds to wait to find a _long_ event. Note that the larger this value is, the slower the response will be for identifying _short_ events as well (i.e. the decision on whether an event is long or short can't be made until this time limit expires).
 
