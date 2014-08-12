@@ -88,4 +88,5 @@ The idea behind the next few **Group Time** values is that bus messages often re
  * `any shell command` - Any text that doesn't start with one of the above tokens will will be executed as a shell command. If your command requires root privileges the simply prefix it with `su -c `. Example: `su -c am start -n com.android.settings/com.android.settings.Settings`
 
 
-Be sure to check out the [[Configuration Samples page|Configuration-Samples]] for ideas and to share your own config!
+
+_*Be sure to check out the [[Configuration Samples page|Configuration-Samples]] for ideas and to share your own config!*_
