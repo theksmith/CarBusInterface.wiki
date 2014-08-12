@@ -35,7 +35,7 @@ Tips:
 
 * In most scenarios you will want to specify a protocol `ATSP` instead of leaving it set to _automatic detection_.
 
-* If you have trouble with your OBD2 dongle sometimes not connecting, try starting the command list with an `ATZ;` to always reset the adapter at application startup.
+* If you have trouble with your OBD2 dongle sometimes not connecting, try beginning the command list with `ATZ;` to always reset the adapter at app startup.
 
 * For the simplest systems, your final command will likely be one to monitor any messages sent _to_ a specific ID (`ATMR##`) or all messages sent _from_ a specific ID (`ATMT##`). You could also monitor _all_ bus messages with `ATMA`, but that will likely affect performance. Note that most newer vehicles are using CAN BUS protocols which are more complex. For those vehicles you'll probably need to set additional filters and/or even change the ID of the OBD2 adapter.
 
