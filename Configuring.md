@@ -20,7 +20,7 @@ Each of the settings in this sections acts a button. The descriptions are self e
 
 ### ODB2 Interface Device
 
-Turn on bluetooth and pair with your OBD2 adapter before trying to choose the device here.
+Turn on bluetooth and pair with your OBD2 adapter **before** attempting to choose the device here.
 
 
 ### OBD2 Interface Startup Commands
