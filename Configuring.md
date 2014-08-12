@@ -39,7 +39,7 @@ Tips:
 
 * For the simplest systems, your final command will likely be one to monitor any messages sent *to* a specific ID (ATMR##) or all messages sent *from* a specific ID (ATMT##). You can also monitor all bus messages with ATMA, but that will likely affect performance. Note that most newer vehicles are using CAN BUS protocols which are more complex. For those vehicles you'll likely need to set additional filters and/or even change the ID of the OBD2 adapter.
 
-For more information on connecting to your specific vehicle, see this article: [...guide to hacking your vehicle bus ... part 1 (hardware interface)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-1/)
+For more information on connecting to your specific vehicle, see this article: [part 1 (hardware interface)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-1/)
 
 
 ## Car Interface Monitors
@@ -55,7 +55,7 @@ Message Text | Silence Errors | Bounce Group Time | Short Group Time | Long Grou
 **EXAMPLE:**
 `3D 11 00 02 D4 | false | 120 | 30 | 100 | 300 | *BUTTON_ROOT=KEYCODE_HOME | *BUTTON_ROOT=KEYCODE_APP_SWITCH`
 
-* **Message Text:** This is the exact string to watch for in the data stream of bus messages coming from the vehicle via the OBD2 adapter. Determining what bus messages are broadcast when the specific event you are wanting to respond to occurs is the most difficult part of using this application. For more information on how to sleuth these messages out (besides Googling), see this article: [a complete guide to hacking your vehicle bus on the cheap & easy – part 2 (interpreting the data)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-2/)
+* **Message Text:** This is the exact string to watch for in the data stream of bus messages coming from the vehicle via the OBD2 adapter. Determining what bus messages are broadcast when the specific event you are wanting to respond to occurs is the most difficult part of using this application. For more information on how to sleuth these messages out (besides Googling), see this article: [part 2 (interpreting the data)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-2/)
 
 * **Silence Errors:** Should be the word _true_ or _false_. A value of _true_ prevents any error pop-up messages when attempting the actions (so set to _false_ normally).
 
