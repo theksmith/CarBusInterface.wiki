@@ -1,6 +1,5 @@
 # Configuration Samples
 
-Please edit this page if you have successfully used this project and add your configuration details.
 
 
 ## 2003 Jeep Grand Cherokee
@@ -27,3 +26,5 @@ Please edit this page if you have successfully used this project and add your co
 
 
 ## Please add your own here...
+
+Please edit this page if you have successfully used this project and add your configuration details.
