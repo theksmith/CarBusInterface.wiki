@@ -1,6 +1,10 @@
 # Configuration Samples
 
 
+## Please share your config...
+
+Please edit this wiki page to list you own successful configuration here!
+
 
 ## 2003 Jeep Grand Cherokee
 
@@ -23,8 +27,3 @@
  `3D 11 04 00 C3 | false | 120 | 60 | 0 | 0 | *VOLUME=UP | `
  * right down button = volume decrease - 
  `3D 11 02 00 76 | false | 120 | 60 | 0 | 0 | *VOLUME=DOWN | `
-
-
-## Please share your config...
-
-Please edit this wiki page to list you own successful configuration here!
