@@ -71,4 +71,6 @@ The idea behind the next few *Group Time* values is that bus messages often repe
 
 * **Short Group Action & Long Group Action:** These are special strings representing what actions to take for this monitor. The *Short Group Action* is required; the *Long Group Action* is optional. See below for possible values:
 
- * (more action string definition coming soon...)
+ * `*ALERT=This is my alert` - Shows a popup alert (Android Toast) with the message specified after the equal sign.
+
+ * `*VOLUME=UP` or `*VOLUME=DOWN` - Increases/Decreases the system volume.
