@@ -7,12 +7,23 @@ Tap on the notification in the Android status bar to enter the settings screen.
 ![settings screenshoot](https://lh3.googleusercontent.com/-_VP1wx_Qh-w/U-jVUL0idxI/AAAAAAAAB8A/fELN_HUmeZo/s800/Screenshot_2014-08-11-07-09-36.png)
 
 
-## ODB2 Interface Device
+# Settings Screen
+
+
+## Options
+
+Each of these settings acts a button, the descriptions are self explanatory.
+
+
+## General Settings
+
+
+### ODB2 Interface Device
 
 Turn on bluetooth and pair with your OBD2 adapter before trying to choose the device here.
 
 
-## OBD2 Interface Startup Commands
+### OBD2 Interface Startup Commands
 
 Enter the ELM327 AT commands needed to configure the OBD2 device for your particular vehicle and monitoring scenario. End each command with a semicolon. Always begin with the commands: ATL1; ATE0;
 
@@ -35,26 +46,29 @@ For more information on connecting to your specific vehicle, see this article: [
 
 Configure a monitor for each bus message that you wish to listen for and respond to.
 
+
+### Monitor 1-10 Config
+
 **FORMAT:**
 Message Text | Silence Errors | Bounce Group Time | Short Group Time | Long Group Time | Long Group Watch Time | Short Group Action | Long Group Action
 
 **EXAMPLE:**
 3D 11 00 02 D4 | false | 120 | 30 | 100 | 300 | *BUTTON_ROOT=KEYCODE_HOME | *BUTTON_ROOT=KEYCODE_APP_SWITCH
 
-**Message Text:** This is the exact string to watch for in the data stream of bus messages coming from the vehicle via the OBD2 adapter. Determining what bus messages are broadcast when the specific event you are wanting to respond to occurs is the most difficult part of using this application. For more information on how to sleuth these messages out (besides Googling), see this article: [a complete guide to hacking your vehicle bus on the cheap & easy – part 2 (interpreting the data)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-2/)
+* **Message Text:** This is the exact string to watch for in the data stream of bus messages coming from the vehicle via the OBD2 adapter. Determining what bus messages are broadcast when the specific event you are wanting to respond to occurs is the most difficult part of using this application. For more information on how to sleuth these messages out (besides Googling), see this article: [a complete guide to hacking your vehicle bus on the cheap & easy – part 2 (interpreting the data)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-2/)
 
-**Silence Errors (true|false):** A value of *true* here prevents any error pop-up messages.
+* **Silence Errors:** Should be the word _true_ or _false_. A value of _true_ prevents any error pop-up messages when attempting the actions (so set to _false_ normally).
 
 The idea behind the next few *Group Time* values is that bus messages often repeat, and you may want to deal with those repeats as a group instead of every single instance. This may happen with physical buttons when they are held down, pressed several times, or even due to unwanted [contact bounce](http://en.wikipedia.org/wiki/Switch#Contact_bounce). There may be other scenarios besides buttons/switches that result in repeating messages as well. If each *Group Time* value is zero, then every single message will be responded to with the *Short Group Action*.
 
-**Bounce Group Time:** Should be zero or a positive integer. This is how long in milliseconds to ignore any repeating bus messages once an action has been taken. Usually used to ignore contact bounce, but you might also just want to limit how often a response can re-occur. 
+* **Bounce Group Time:** Should be zero or a positive integer. This is how long in milliseconds to ignore any repeating bus messages once an action has been taken. Usually used to ignore contact bounce, but you might also just want to limit how often a response can re-occur. 
 
-**Short Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a "Short" event. Each time a "Short" group is encountered, the *Short Group Action* will be taken.
+* **Short Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a _short_ event. Each time a _short_ event is encountered, the *Short Group Action* will be taken.
 
-**Long Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a "Long" event. Each time a "Long" group is encountered, the *Long Group Action* will be taken.
+* **Long Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a _long_ event. Each time a _long_ event is encountered, the *Long Group Action* will be taken.
 
-**Long Group Watch Time:** Should be zero if not using "Long" groups, or else a positive integer greater than the *Long Group Time* value. This is the maximum time in milliseconds to wait to find a "Long" group. Note that the longer this value is, the slower the response will seem for identifying a "Short" group as well (i.e. a decision on whether a group is long or short can't be made until this time limit expires).
+* **Long Group Watch Time:** Should be zero if not using _long_ events, or else a positive integer greater than the *Long Group Time* value. This is the maximum time in milliseconds to wait to find a _long_ event. Note that the larger this value is, the slower the response will be for identifying _short_ events as well (i.e. the decision on whether an event is long or short can't be made until this time limit expires).
 
-**Short Group Action & Long Group Action:** These are special strings representing what actions to take for this monitor. The *Short Group Action* is always required, but *Long Group Action* is optional.
+* **Short Group Action & Long Group Action:** These are special strings representing what actions to take for this monitor. The *Short Group Action* is required; the *Long Group Action* is optional.
 
 (action string definition coming soon...)
