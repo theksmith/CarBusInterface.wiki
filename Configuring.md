@@ -1,4 +1,4 @@
-# Configuring
+# Configuring the App
 
 Tap on the notification in the Android status bar to enter the settings screen.
 
@@ -12,7 +12,7 @@ Tap on the notification in the Android status bar to enter the settings screen.
 
 ## Options
 
-Each of these settings acts a button, the descriptions are self explanatory.
+Each of the settings in this sections acts a button. The descriptions are self explanatory.
 
 
 ## General Settings
@@ -47,7 +47,7 @@ For more information on connecting to your specific vehicle, see this article: [
 Configure a monitor for each bus message that you wish to listen for and respond to.
 
 
-### Monitor 1-10 Config
+### Monitor 1 Config, Monitor 2 Config, etc.
 
 **FORMAT:**
 Message Text | Silence Errors | Bounce Group Time | Short Group Time | Long Group Time | Long Group Watch Time | Short Group Action | Long Group Action
@@ -69,6 +69,6 @@ The idea behind the next few *Group Time* values is that bus messages often repe
 
 * **Long Group Watch Time:** Should be zero if not using _long_ events, or else a positive integer greater than the *Long Group Time* value. This is the maximum time in milliseconds to wait to find a _long_ event. Note that the larger this value is, the slower the response will be for identifying _short_ events as well (i.e. the decision on whether an event is long or short can't be made until this time limit expires).
 
-* **Short Group Action & Long Group Action:** These are special strings representing what actions to take for this monitor. The *Short Group Action* is required; the *Long Group Action* is optional.
+* **Short Group Action & Long Group Action:** These are special strings representing what actions to take for this monitor. The *Short Group Action* is required; the *Long Group Action* is optional. See below for possible values:
 
-(action string definition coming soon...)
+* * (more action string definition coming soon...)
