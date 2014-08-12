@@ -20,7 +20,7 @@ EVERYTHING INCLUDED IN THIS REPOSITORY IS FOR INFORMATION PURPOSES ONLY. I AM NO
 
 ## Getting Started
 
-1. Verify you have everything listed on the [Requirements page](https://github.com/theksmith/CarBusInterface/wiki/Requirements)
+1. Verify you have everything listed on the [[Requirements page][Requirements]].
 
 2. Turn on bluetooth, find and pair your OBD2 adapter with your Android device.
 
@@ -28,4 +28,4 @@ EVERYTHING INCLUDED IN THIS REPOSITORY IS FOR INFORMATION PURPOSES ONLY. I AM NO
 
 4. There will be notification in the Android status bar with a key icon. Tap this notification to go to the app's settings screen. Select your device under the "OBD2 Interface Device" setting and then tap the "Apply Changes & Restart App" option. After a few seconds the notification should say "Connected to (your adapter)".
 
-4. Configure the app for your scenario. See the [Configuration page](https://github.com/theksmith/CarBusInterface/wiki/Configuration-Help) for details. Be sure to tap the tap the "Apply Changes & Restart App" option after changing settings.
+4. Configure the app for your scenario. See the [[Configuration page][Configuration-Help]] for details. Be sure to tap the tap the "Apply Changes & Restart App" option after changing settings.
