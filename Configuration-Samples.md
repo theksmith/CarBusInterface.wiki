@@ -27,4 +27,4 @@
 
 ## Please add your own setup here...
 
-Please edit this wiki page to add you own successful configuration here!
+Please edit this wiki page to share you own successful configuration here!
