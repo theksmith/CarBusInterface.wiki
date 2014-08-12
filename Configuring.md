@@ -71,4 +71,4 @@ The idea behind the next few *Group Time* values is that bus messages often repe
 
 * **Short Group Action & Long Group Action:** These are special strings representing what actions to take for this monitor. The *Short Group Action* is required; the *Long Group Action* is optional. See below for possible values:
 
-* * (more action string definition coming soon...)
+ * (more action string definition coming soon...)
