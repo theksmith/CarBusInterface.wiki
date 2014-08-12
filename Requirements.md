@@ -1,4 +1,4 @@
-# Requirements
+# App Requirements
 
 * An **Android device with Bluetooth** capability, running Android 4.1 or newer. Most of the code could be ported to earlier versions of Android without much work. Root access is not required for the basic functionality, but is helpful for some advanced features.
 
