@@ -1,9 +1,9 @@
 # Configuration Samples
 
 
-## Please share your config...
+## Share your config!
 
-Please edit this wiki page to list you own successful configuration here!
+Please edit this wiki page to list you own successful configuration here...
 
 
 ## 2003 Jeep Grand Cherokee
