@@ -59,17 +59,17 @@ Message Text | Silence Errors | Bounce Group Time | Short Group Time | Long Grou
 
 * **Silence Errors:** Should be the word _true_ or _false_. A value of _true_ prevents any error pop-up messages when attempting the actions (so set to _false_ normally).
 
-The idea behind the next few *Group Time* values is that bus messages often repeat, and you may want to deal with those repeats as a group instead of every single instance. This may happen with physical buttons when they are held down, pressed several times, or even due to unwanted [contact bounce](http://en.wikipedia.org/wiki/Switch#Contact_bounce). There may be other scenarios besides buttons/switches that result in repeating messages as well. If each *Group Time* value is zero, then every single message will be responded to with the *Short Group Action*.
+The idea behind the next few **Group Time** values is that bus messages often repeat, and you may want to deal with those repeats as a group instead of every single instance. This may happen with physical buttons when they are held down, pressed several times, or even due to unwanted [contact bounce](http://en.wikipedia.org/wiki/Switch#Contact_bounce). There may be other scenarios besides buttons/switches that result in repeating messages as well. If each **Group Time** value is zero, then every single message will be responded to with the **Short Group Action**.
 
 * **Bounce Group Time:** Should be zero or a positive integer. This is how long in milliseconds to ignore any repeating bus messages once an action has been taken. Usually used to ignore contact bounce, but you might also just want to limit how often a response can re-occur. 
 
-* **Short Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a _short_ event. Each time a _short_ event is encountered, the *Short Group Action* will be taken.
+* **Short Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a _short_ event. Each time a _short_ event is encountered, the **Short Group Action** will be taken.
 
 * **Long Group Time:** Should be zero or a positive integer. This is the minimum time in milliseconds to group together repeating bus messages as a _long_ event. Each time a _long_ event is encountered, the *Long Group Action* will be taken.
 
-* **Long Group Watch Time:** Should be zero if not using _long_ events, or else a positive integer greater than the *Long Group Time* value. This is the maximum time in milliseconds to wait to find a _long_ event. Note that the larger this value is, the slower the response will be for identifying _short_ events as well (i.e. the decision on whether an event is long or short can't be made until this time limit expires).
+* **Long Group Watch Time:** Should be zero if not using _long_ events, or else a positive integer greater than the **Long Group Time** value. This is the maximum time in milliseconds to wait to find a _long_ event. Note that the larger this value is, the slower the response will be for identifying _short_ events as well (i.e. the decision on whether an event is long or short can't be made until this time limit expires).
 
-* **Short Group Action** & **Long Group Action:** These are strings representing what actions to take for this monitor. The *Short Group Action* is required; the *Long Group Action* is optional. Possible values:
+* **Short Group Action** & **Long Group Action:** These are strings representing what actions to take for this monitor. The **Short Group Action** is required; the **Long Group Action** is optional. Possible values:
 
  * `*ALERT=` - Shows a popup alert (Android Toast) with the message specified after the equal sign. Use this during troubleshooting to verify your monitors are being seen reliably, then move on to specifying the action you really want to accomplish. Example: `*ALERT=Button #2 was pressed!`
 
