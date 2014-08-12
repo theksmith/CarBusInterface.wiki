@@ -37,7 +37,7 @@ Tips:
 
 * If you have trouble with your OBD2 dongle sometimes not connecting, try starting the command list with an `ATZ;` to always reset the adapter at application startup.
 
-* For the simplest systems, your final command will likely be one to monitor any messages sent *to* a specific ID (`ATMR##`) or all messages sent *from* a specific ID (`ATMT##`). You can also monitor all bus messages with `ATMA`, but that will likely affect performance. Note that most newer vehicles are using CAN BUS protocols which are more complex. For those vehicles you'll probably need to set additional filters and/or even change the ID of the OBD2 adapter.
+* For the simplest systems, your final command will likely be one to monitor any messages sent _to_ a specific ID (`ATMR##`) or all messages sent _from_ a specific ID (`ATMT##`). You could also monitor _all_ bus messages with `ATMA`, but that will likely affect performance. Note that most newer vehicles are using CAN BUS protocols which are more complex. For those vehicles you'll probably need to set additional filters and/or even change the ID of the OBD2 adapter.
 
 For more information on connecting to your specific vehicle, see this article: [part 1 (hardware interface)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-1/)
 
