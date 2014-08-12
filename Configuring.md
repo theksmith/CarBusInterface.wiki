@@ -45,7 +45,7 @@ Message Text | Silence Errors | Bounce Group Time | Short Group Time | Long Grou
 
 **Silence Errors (true|false):** A value of *true* here prevents any error pop-up messages.
 
-The idea behind the next few *Group Time* values is that bus messages often repeat, and you may want to deal with those repeats as a group instead of every single instance. This may happen with physical buttons when they are held down, pressed several times, or even due to unwanted (contact bounce)[http://en.wikipedia.org/wiki/Switch#Contact_bounce]. There may be other scenarios besides buttons/switches that result in repeating messages as well. If each *Group Time* value is zero, then every single message will be responded to with the *Short Group Action*.
+The idea behind the next few *Group Time* values is that bus messages often repeat, and you may want to deal with those repeats as a group instead of every single instance. This may happen with physical buttons when they are held down, pressed several times, or even due to unwanted [contact bounce](http://en.wikipedia.org/wiki/Switch#Contact_bounce). There may be other scenarios besides buttons/switches that result in repeating messages as well. If each *Group Time* value is zero, then every single message will be responded to with the *Short Group Action*.
 
 **Bounce Group Time:** Should be zero or a positive integer. This is how long in milliseconds to ignore any repeating bus messages once an action has been taken. Usually used to ignore contact bounce, but you might also just want to limit how often a response can re-occur. 
 
