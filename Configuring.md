@@ -71,6 +71,10 @@ The idea behind the next few *Group Time* values is that bus messages often repe
 
 * **Short Group Action & Long Group Action:** These are special strings representing what actions to take for this monitor. The *Short Group Action* is required; the *Long Group Action* is optional. See below for possible values:
 
- * `*ALERT=This is my alert` - Shows a popup alert (Android Toast) with the message specified after the equal sign.
+ * `*ALERT=This is my alert` - Shows a popup alert (Android Toast) with the message specified after the equal sign. Use this during troubleshooting to verify your monitors are being seen reliably, then move on to specifying the action you really want to accomplish.
 
  * `*VOLUME=UP` or `*VOLUME=DOWN` - Increases/Decreases the system volume.
+
+ * `*VOLUME_HIDDEN=UP` or `*VOLUME_HIDDEN=DOWN` - Same as above but does not show the volume slider dialog during the change.
+
+ * `*MEDIA_BUTTON=` - Attempts to simulate a hardware media button without requiring _root_ privileges. This may not always work as intended, if you have root access then just use `*BUTTON_ROOT=` instead. Specify which button using one of the KEYCODE_MEDIA_* strings ([see this page](http://developer.android.com/reference/android/view/KeyEvent.html)). Example: `*MEDIA_BUTTON=KEYCODE_MEDIA_PLAY_PAUSE`
