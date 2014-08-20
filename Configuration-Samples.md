@@ -10,7 +10,7 @@ Please edit this wiki page to list you own successful configuration here...
 
 * **Use:** I use the factory steering wheel mounted stereo buttons to control a XOOM tablet configured as a carputer (completely replaced the factory head unit). [More details here...](http://www.mp3car.com/worklogs/155150-motorola-xoom-2003-jeep-grand-cherokee-4x4.html)
 
-* **Physical Connection:** Originally just on the factory OBD2 port, then later I attached the OBD2 adapter's J1850 VPW signal pin directly to the "Chrysler PCI Data" wire found in the radio harness bundle so that I could have the adapter with my other carputer electronics instead of running an OBD2 extension cable.
+* **Physical Connection:** Originally just on the factory OBD2 port, then later I attached the OBD2 adapter's J1850 VPW signal pin directly to the "Chrysler PCI Data" wire found in the radio harness so that I could have the ODB2 dongle with my other carputer electronics and not need to run an OBD2 extension cable (which also keeps the factory diagnostic port open for getting emissions checkups).
 
 * **OBD2 Interface Startup Commands:** Basically I just set the protocol to J1850 VPW for the Chrysler PCI bus and then monitor for any messages sent to the original radio which was node ID 11 - `ATL1; ATE0; ATS1; ATH1; ATSP2; ATMR11;`
 
