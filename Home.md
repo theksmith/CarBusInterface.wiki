@@ -1,13 +1,13 @@
 # The _Car Bus Interface_ Project
 
-An Android application for interfacing with a vehicle's communication bus via Bluetooth OBD2 dongle. It allows the Android device to respond to specific bus messages, such as those occurring when the user presses radio control buttons.
+An android application for interfacing with a vehicle's communication bus via Bluetooth OBD2 dongle (ELM327 compatible). It allows the Android device to respond to specific bus messages, such as those occurring when the user presses physical buttons inside the vehicle.
 
 
 ## Purpose
 
-The primary use case is for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wish to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, you could have the Android device respond to any message that is broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
+The original use case was for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wanted to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, you could have the Android device respond to any messages that are broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
 
-This is NOT an OBDII or "code reader" type application. An OBDII dongle is used only to provide a hardware interface to non-diagnostic vehicle buses which use standard OBDII protocols (SAE J1850 PWM, SAE J1850 VPW, ISO 9141-2, ISO 14230-4 KWP, ISO 15765-4 CAN, SAE J1939 CAN).
+This is NOT an OBDII or "code reader" type application. An OBDII dongle is used only to provide a hardware interface to non-diagnostic vehicle buses which also use standard OBDII protocols (SAE J1850 PWM, SAE J1850 VPW, ISO 9141-2, ISO 14230-4 KWP, ISO 15765-4 CAN, SAE J1939 CAN).
 
 
 ## Disclaimer
@@ -25,4 +25,4 @@ EVERYTHING INCLUDED IN THIS REPOSITORY IS FOR INFORMATION PURPOSES ONLY. I AM NO
 
 4. There will be notification in the Android status bar with a key icon. Tap this notification to go to the app's settings screen. Select your device under the "OBD2 Interface Device" setting and then tap the "Apply Changes & Restart App" option. After a few seconds the notification should say "Connected to (your adapter)".
 
-4. Configure the app for your scenario. See the [[Configuration page|Configuration-Help]] for details. Be sure to tap the tap the "Apply Changes & Restart App" option after changing settings.
+4. Configure the app for your scenario. See the [[Configuration page|Configuration-Help]] for details. Be sure to tap the tap the "Apply Changes & Restart App" option after updating settings.
