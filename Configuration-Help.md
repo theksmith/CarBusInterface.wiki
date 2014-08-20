@@ -12,7 +12,7 @@ Tap on the notification in the Android status bar to enter the settings screen.
 
 ## Options
 
-Each of the settings in this sections acts a button. The descriptions are self explanatory.
+Items in this section are tappable action buttons. The descriptions are self explanatory.
 
 
 ## General Settings
