@@ -5,9 +5,9 @@ An android application for interfacing with a vehicle's communication bus via Bl
 
 ## Purpose
 
-The original use case was for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wanted to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, the device should respond to any messages that are broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
+The original use case was for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wanted to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, the app could be used to have the device respond to any messages that are broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
 
-This is NOT an OBDII or "code reader" type application. An OBDII dongle is used only to provide a hardware interface to non-diagnostic vehicle buses which also use standard OBDII protocols (SAE J1850 PWM, SAE J1850 VPW, ISO 9141-2, ISO 14230-4 KWP, ISO 15765-4 CAN, SAE J1939 CAN).
+This is NOT an OBDII or "code reader" type application. An OBDII dongle is used only to provide a hardware interface to non-diagnostic vehicle buses which typically also use standard OBDII protocols (SAE J1850 PWM, SAE J1850 VPW, ISO 9141-2, ISO 14230-4 KWP, ISO 15765-4 CAN, SAE J1939 CAN).
 
 
 ## How Does it Work?
@@ -20,7 +20,7 @@ This is NOT an OBDII or "code reader" type application. An OBDII dongle is used 
 
 * You configure the app to pay attention only to specific messages. When it receives one of those messages then it and responds with whatever action you have defined.
 
-* The "gotcha" is this: You need to know where to hook up the bluetooth adapter, which commands to configure it with, and what the messages you care about look like. This requires a bunch of Googling or experimentation. This information is different for nearly every year/make/model and is often not published by the manufacturers.
+* The "gotcha" is this: You need to know where to hook up the bluetooth adapter, which commands to configure it with, and what the messages you care about look like. This usually requires a bunch of Googling or experimentation. The information is different for nearly every year/make/model and is often not published by the manufacturers. This Wiki includes a [[Sample Configurations page|Configuration-Samples]] for people to share the settings that worked for their car.
 
 
 ## Disclaimer
