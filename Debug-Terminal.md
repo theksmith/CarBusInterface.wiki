@@ -13,7 +13,7 @@ If the app is currently connected and monitoring an active bus then you should s
 
 General bus data being received is shown in silver. Received bus messages that are matched with one of the current [[interface monitors|Configuration-Help#car-interface-monitors]] are shown in green. Commands sent are shown in white. Error and other application status messages are shown in red.
 
-Important Note: The app continues to receive and process data even if you switch to another app or return to the home screen. **However, the terminal only shows data that is sent/received while the debug terminal screen is being viewed.** This limitation should be removed in the next version.
+**Important Note:** The app continues to receive and process data even if you switch to another app or return to the home screen. However, the terminal only shows data that is sent/received _while the debug terminal screen is being viewed_. This limitation should be removed in the next version.
 
 
 ### Options Menu
