@@ -5,9 +5,22 @@ An android application for interfacing with a vehicle's communication bus via Bl
 
 ## Purpose
 
-The original use case was for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wanted to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, the device sould respond to any messages that are broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
+The original use case was for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wanted to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, the device should respond to any messages that are broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
 
 This is NOT an OBDII or "code reader" type application. An OBDII dongle is used only to provide a hardware interface to non-diagnostic vehicle buses which also use standard OBDII protocols (SAE J1850 PWM, SAE J1850 VPW, ISO 9141-2, ISO 14230-4 KWP, ISO 15765-4 CAN, SAE J1939 CAN).
+
+
+## How Does it Work?
+
+* You connect a bluetooth ELM327 based OBD2 adapter to your vehicle. This could be using the factory diagnostic port or may require custom wiring depending on the vehicle.
+
+* When the app launches it sends the startup (configuration) commands you have specified to the bluetooth adapter. The final command must be one that tells the adapter to "listen" to the vehicle's bus in some way.
+
+* When something happens with one of the vehicle's components that is connected to the bus you are monitoring, the component will broadcast a unique message on the bus. The bluetooth adapter "hears" the messages and relays them to the app. 
+
+* You configure the app to pay attention only to specific messages. When it receives one of those messages then it and responds with whatever action you have defined.
+
+* The "gotcha" is this: You need to know where to hook up the bluetooth adapter, which commands to configure it with, and what the messages you care about look like. This requires a bunch of Googling or experimentation. This information is different for nearly every year/make/model and is often not published by the manufacturers.
 
 
 ## Disclaimer
