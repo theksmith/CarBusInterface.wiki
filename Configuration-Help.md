@@ -22,6 +22,11 @@ Items in this section are tappable action buttons (the descriptions are self exp
 ## General Settings
 
 
+### Automatic Launch
+
+Allows the app to launch or close automatically when bluetooth is enabled or disabled.
+
+
 ### ELM327 Interface Device
 
 Turn on bluetooth and pair with your ELM327 based OBD2 adapter _before_ attempting to choose the device here.
@@ -35,11 +40,11 @@ Consult the [ELM327 Datasheet](http://www.elmelectronics.com/DSheets/ELM327DS.pd
 
 Tips:
 
-* Issue formatting commands such as `ATS1` and `ATH1` so you know for sure that the monitored bus messages will be formatted consistent with your expectations.
+* Issue formatting commands such as `ATS(0/1)`, `ATH(0/1)`, or `ATAL` so that the monitored bus messages will be formatted as you expect even if another app changed your OBD2 adapter's default settings.
 
-* In most scenarios you will want to specify a protocol `ATSP` instead of leaving it set to _automatic detection_.
+* In most scenarios you will want to specify a protocol `ATSP(#)` instead of leaving it set to _automatic detection_.
 
-* If you have trouble with your OBD2 dongle sometimes not connecting, try beginning the command list with `ATZ;` instead of `ATWS;`. This will cause the device to do a full reset upon app startup.
+* If you have trouble with your OBD2 adapter sometimes not connecting, try beginning the command list with `ATZ;` instead of `ATWS;`. This will cause the adapter to do a full reset upon app startup.
 
 * For the simplest systems, your final command will likely be one to monitor messages sent _to_ a specific ID with `ATMR##` or messages sent _from_ a specific ID with `ATMT##`. You could also monitor _all_ bus messages with `ATMA`, but that will likely affect performance or result in BUFFER FULL errors. Note that most newer vehicles are using CAN BUS protocols which are more complex. For those vehicles you'll probably need to set additional filters with AT commands. It's also very likely that those vehicles will require splicing into a different wire than what the diagnostic port exposes.
 
