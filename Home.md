@@ -20,7 +20,7 @@ This is NOT an OBD2 "code reader" type application. An OBD-II dongle is used onl
 
 * You configure the app to pay attention only to specific messages. When it receives one of those messages then it and responds with whatever action you have defined.
 
-* The "gotcha" is this: You need to know where to hook up the bluetooth adapter, which commands to configure it with, and what the messages you care about look like. This usually requires a bunch of Googling or experimentation. The information is different for nearly every year/make/model and is often not published by the manufacturers. This Wiki includes a [[Sample Configurations page|Configuration-Samples]] for people to share the settings that worked for their car.
+* The "gotcha": You need to know where to hook up the bluetooth adapter, which commands to configure it with, and what the messages you care about look like. This usually requires a bunch of Googling or experimentation. The information is different for nearly every year/make/model and is often not published by the manufacturers. This Wiki includes a [[Sample Configurations page|Configuration-Samples]] for people to share the settings that worked for their car.
 
 
 ## Disclaimer
@@ -38,4 +38,4 @@ EVERYTHING INCLUDED IN THIS REPOSITORY IS FOR INFORMATION PURPOSES ONLY. THOSE I
 
 4. There will be notification in the Android status bar with a key icon. Tap this notification to go to the app's settings screen. Select your device under the "OBD2 Interface Device" setting and then tap the "Apply Changes & Restart App" option. After a few seconds the notification should say "Connected to (your adapter)".
 
-4. Configure the app for your scenario. See the [[Configuration page|Configuration-Help]] for details. Be sure to tap the "Apply Changes & Restart App" option after changing any settings.
+4. Configure the app for your scenario. See the [[Configuration Help page|Configuration-Help]] for details. Be sure to tap the "Apply Changes & Restart App" option after changing any settings.
