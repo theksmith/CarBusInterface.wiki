@@ -48,7 +48,7 @@ For more information on connecting to your specific vehicle, see this article: [
 
 ## Car Interface Monitors
 
-Configure a monitor for each bus message that you wish to listen for and respond to.
+Configure a monitor for each bus message that you wish to listen for and respond to. The app is currently limited to a maximum of 10 monitors.
 
 
 ### Monitor 1 Config, Monitor 2 Config, etc.
@@ -91,6 +91,8 @@ The idea behind the next few **Group Time** values is that bus messages often re
 
  * `any shell command` - Any text that doesn't start with one of the above tokens will will be executed as a shell command. If your command requires root privileges then simply prefix it with `su -c `. Example: `su -c am start -n com.android.settings/com.android.settings.Settings`
 
+_Be sure to check out the [[Configuration Samples page|Configuration-Samples]] for ideas and to share your own config!_
+
 
 ## Advanced
 
@@ -98,7 +100,3 @@ The idea behind the next few **Group Time** values is that bus messages often re
 ### Debug Terminal
 
 Please see the [[Debug Terminal page|Debug-Terminal]] for details on this option.
-
-
-
-_Be sure to check out the [[Configuration Samples page|Configuration-Samples]] for ideas and to share your own config!_
