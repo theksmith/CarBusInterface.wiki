@@ -33,6 +33,6 @@ EVERYTHING INCLUDED IN THIS REPOSITORY IS FOR INFORMATION PURPOSES ONLY. THOSE I
 
 3. Install and launch the app. 
 
-4. There will be notification in the Android status bar with a key icon. Tap this notification to go to the app's settings screen. Select your device under the "OBD2 Interface Device" setting and then tap the "Apply Changes & Restart App" option. After a few seconds the notification should say "Connected to (your adapter)".
+4. There will be notification in the Android status bar with a key icon. Tap the notification to go to the app's settings screen. Select your device under the "OBD2 Interface Device" setting and then tap the "Apply Changes & Restart App" option. After a few seconds the notification should say "Connected to (your adapter)".
 
-4. Configure the app for your scenario. See the [[Configuration Help page|Configuration-Help]] for details. Be sure to tap the "Apply Changes & Restart App" option after changing any settings.
+4. Configure the remainder of the settings for your scenario and then restart the app once more to apply your changes. See the [[Configuration Help page|Configuration-Help]] for details.
