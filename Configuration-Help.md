@@ -1,4 +1,4 @@
-# Configuring the App
+# Configuring the App (v0.7)
 
 Tap on the notification in the Android status bar to enter the settings screen.
 
