@@ -3,6 +3,11 @@
 An android application for interfacing with a vehicle's communication bus via bluetooth OBD2 dongle (ELM327 compatible). It allows the Android device to respond to specific bus messages, such as those occurring when the user presses physical buttons inside the vehicle.
 
 
+## Disclaimer
+
+EVERYTHING INCLUDED IN THIS REPOSITORY IS FOR INFORMATION PURPOSES ONLY. THOSE INVOLVED IN THIS PROJECT ARE NOT RESPONSIBLE FOR ANY DAMAGE TO VEHICLES, DEVICES OR YOURSELF. DO NOT ATTEMPT ANYTHING MENTIONED HERE UNLESS YOU KNOW WHAT YOU ARE DOING!
+
+
 ## Purpose
 
 The original use case was for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wanted to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, the app could be used to have the device respond to any messages that are broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
@@ -21,11 +26,6 @@ This is NOT an OBD2 "code reader" type application. An OBD-II dongle is used onl
 * You configure the app to pay attention only to specific messages. When it receives one of those messages then it and responds with whatever action you have defined.
 
 * The "gotcha": You need to know where to hook up the bluetooth adapter, which commands to configure it with, and what the messages you care about look like. This usually requires a bunch of Googling or experimentation. The information is different for nearly every year/make/model and is often not published by the manufacturers. This Wiki includes a [[Configuration Samples page|Configuration-Samples]] for people to share the settings that worked for their car.
-
-
-## Disclaimer
-
-EVERYTHING INCLUDED IN THIS REPOSITORY IS FOR INFORMATION PURPOSES ONLY. THOSE INVOLVED IN THIS PROJECT ARE NOT RESPONSIBLE FOR ANY DAMAGE TO VEHICLES, DEVICES OR YOURSELF. DO NOT ATTEMPT ANYTHING MENTIONED HERE UNLESS YOU KNOW WHAT YOU ARE DOING!
 
 
 ## Getting Started
