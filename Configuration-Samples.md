@@ -3,7 +3,7 @@
 
 ## Share your config!
 
-Please edit this wiki page to list you own successful configuration here...
+Please edit this wiki page to add you own successful configuration...
 
 
 ## 2003 Jeep Grand Cherokee
