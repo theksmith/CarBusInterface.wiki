@@ -1,4 +1,4 @@
-# Sample Configurations
+# Configuration Samples
 
 
 ## Share your config!
