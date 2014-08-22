@@ -16,7 +16,7 @@ Tap on the notification in the Android status bar to enter the settings screen.
 
 ## Options
 
-Items in this section are tappable action buttons (the descriptions are self explanatory).
+Items in this section are tappable action buttons. The descriptions are self-explanatory.
 
 
 ## General Settings
@@ -104,4 +104,4 @@ _Be sure to check out the [[Configuration Samples page|Configuration-Samples]] f
 
 ### Debug Terminal
 
-Please see the [[Debug Terminal page|Debug-Terminal]] for details on this option.
+Navigates to the [[Debug Terminal|Debug-Terminal]] screen.
