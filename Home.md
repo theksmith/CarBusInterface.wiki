@@ -5,7 +5,7 @@ An android application for interfacing with a vehicle's communication bus via Bl
 
 ## Purpose
 
-The original use case was for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wanted to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, you could have the Android device respond to any messages that are broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
+The original use case was for those with an Android based tablet acting as a [carputer](http://en.wikipedia.org/wiki/Carputer) who wanted to have their steering wheel mounted factory stereo buttons control the Android device (adjust volume, change media tracks, etc). However, the device sould respond to any messages that are broadcast on the vehicle's bus - from a window rolling down to having reached engine operating temperature.
 
 This is NOT an OBDII or "code reader" type application. An OBDII dongle is used only to provide a hardware interface to non-diagnostic vehicle buses which also use standard OBDII protocols (SAE J1850 PWM, SAE J1850 VPW, ISO 9141-2, ISO 14230-4 KWP, ISO 15765-4 CAN, SAE J1939 CAN).
 
