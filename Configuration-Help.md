@@ -51,7 +51,7 @@ Tips:
 For more information on connecting to your specific vehicle, see this article: [a complete guide to hacking your vehicle ... part 1 (hardware interface)](http://theksmith.com/technology/hack-vehicle-bus-cheap-easy-part-1/)
 
 
-## Car Interface Monitors
+## Interface Monitors
 
 Configure a monitor for each bus message that you wish to listen for and respond to. The app is currently limited to a maximum of 10 monitors.
 
