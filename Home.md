@@ -2,7 +2,7 @@
 
 An android application for interfacing with a vehicle's communication bus via bluetooth OBD2 dongle (ELM327 compatible). It allows the Android device to respond to specific bus messages, such as those occurring when the user presses physical buttons inside the vehicle. 
 
-An example use case would be pressing one of the factory steering wheel mounted stereo remote buttons and your Android tablet based [carputer](http://en.wikipedia.org/wiki/Carputer) changes the current song.
+An example use case would be pressing one of your car's factory steering wheel mounted stereo remote buttons and your Android tablet based [carputer](http://en.wikipedia.org/wiki/Carputer) changes the current song.
 
 Note: This is not an OBD2 "code reader" type application. An OBD-II dongle is used only to provide a hardware interface to non-diagnostic vehicle buses which typically also use standard OBD-II protocols (SAE J1850 PWM, SAE J1850 VPW, ISO 9141-2, ISO 14230-4 KWP, ISO 15765-4 CAN, SAE J1939 CAN).
 
