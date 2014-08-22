@@ -1,6 +1,6 @@
 # App Requirements
 
-* An **Android device with bluetooth**, running Android 4.1 or newer. Most of the code could be ported to earlier versions of Android fairly easily. Root access is not required for the basic functionality, but is needed for some advanced features.
+* An **Android (4.1 or newer) device with bluetooth**. Most of the code could easily be ported to earlier versions of Android. Root access is not required for basic functionality, but is needed for some advanced features.
 
 * An inexpensive **bluetooth ELM327 based OBD2 adapter**. Note that many of the cheapest eBay clones do not implement every protocol correctly. [This one](http://amzn.to/1oCmW0X) seems to work well.
 
