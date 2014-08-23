@@ -2,7 +2,7 @@
 
 This screen provides a simple terminal interface to the currently connected ELM327 based OBD2 adapter. It is primarily intended to allow reviewing the exact bus data that the application is receiving. You can also send AT commands to the ELM327 device.
 
-This feature is accessed from the option at the bottom of the [[Settings Screen|Settings#settings-screen]].
+This feature is accessed from the option at the bottom of the [[Settings screen|Settings#settings-screen]].
 
 ![debug terminal](https://lh5.googleusercontent.com/-TLPMPie_v9A/U_cIpHVRC5I/AAAAAAAAB9E/agtNc7m93HA/s800/Screenshot_2014-08-22-01-42-14.png)
 
