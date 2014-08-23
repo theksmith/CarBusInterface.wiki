@@ -1,6 +1,6 @@
 # The _Car Bus Interface_ Project
 
-An android application for interfacing with a vehicle's communication bus via bluetooth OBD2 dongle (ELM327 compatible). It allows the Android device to respond to specific bus messages, such as those occurring when the user presses physical buttons inside the vehicle. 
+An Android application for interfacing with a vehicle's communication bus via bluetooth OBD2 dongle (ELM327 compatible). It allows the Android device to respond to specific bus messages, such as those occurring when the user presses physical buttons inside the vehicle. 
 
 An example use case would be pressing one of your car's factory steering wheel mounted stereo remote buttons and your Android tablet based [carputer](http://en.wikipedia.org/wiki/Carputer) changes the current song.
 
