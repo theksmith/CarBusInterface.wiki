@@ -1,6 +1,6 @@
 # The Settings Screen (v0.8)
 
-Tap the notification in the Android status bar to enter the settings screen.
+Tap on the notification in the Android status bar to enter the settings screen.
 
 ![notification expanded](https://lh5.googleusercontent.com/-ViUvBzmiwS8/U_cIk4AaXpI/AAAAAAAAB8o/t4sDRvKe_nA/s800/Screenshot_2014-08-22-01-39-10.png)
 
