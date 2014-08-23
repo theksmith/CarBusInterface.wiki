@@ -4,9 +4,6 @@ Tap the notification in the Android status bar to enter the settings screen.
 
 ![notification expanded](https://lh5.googleusercontent.com/-ViUvBzmiwS8/U_cIk4AaXpI/AAAAAAAAB8o/t4sDRvKe_nA/s800/Screenshot_2014-08-22-01-39-10.png)
 
-
-# Settings Screen
-
 ![settings screen](https://lh4.googleusercontent.com/-mlCOV4YceOA/U_cImrAOUvI/AAAAAAAAB8w/k0QJ3c3aL_E/s800/Screenshot_2014-08-22-01-39-31.png)
 
 ![settings screen scrolled to bottom](https://lh4.googleusercontent.com/-yATJKmUgBHc/U_cInVtn6AI/AAAAAAAAB84/gHb5yvuKeHE/s800/Screenshot_2014-08-22-01-39-46.png)
