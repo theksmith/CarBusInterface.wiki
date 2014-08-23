@@ -1,4 +1,4 @@
-# The Debug Terminal (v0.8)
+# The Debug Terminal Screen (v0.8)
 
 This screen provides a simple terminal interface to the currently connected ELM327 based OBD2 adapter. It is primarily intended to allow reviewing the exact bus data that the application is receiving. You can also send AT commands to the ELM327 device.
 
