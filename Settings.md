@@ -1,4 +1,4 @@
-# Settings Screen (v0.8)
+# The Settings Screen (v0.8)
 
 Tap the notification in the Android status bar to enter the settings screen.
 
