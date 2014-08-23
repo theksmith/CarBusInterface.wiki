@@ -44,4 +44,4 @@ Tip: This feature is useful when deciding how to configure the **Group Time** se
 
 #### Re-send Startup Commands
 
-Choosing this option will re-send the currently configured [[Interface Startup Commands|Settings#interface-startup-commands]]. This is useful if you've stopped the default monitoring by sending custom commands and later want to resume normal operation.
+Choosing this option will re-send the currently configured [[interface startup commands|Settings#interface-startup-commands]]. This is useful if you've stopped the default monitoring by sending custom commands and later want to resume normal operation.
