@@ -27,3 +27,22 @@ Please edit this wiki page to add you own successful configuration...
  `3D 11 04 00 C3 | false | 120 | 60 | 0 | 0 | *VOLUME=UP | `
  * right down button = volume decrease - 
  `3D 11 02 00 76 | false | 120 | 60 | 0 | 0 | *VOLUME=DOWN | `
+
+## 2001 Chrysler 300m
+
+* **Use:** I use the factory steering wheel mounted controls to control my LG Optimus L5 running Android 4.1.2 stock as a media player.
+
+* **Physical Connection:** Just on the factory OBD2 port using an inexpensive Bluetooth OBD2 dongle.
+
+* **OBD2 Interface Startup Commands:** I just used the default settings, which I assume was node ID 11 - `ATWS; ATL0; ATE0; ATS1; ATH1; ATSP2; ATMR11;`
+
+* **Car Interface Monitors:**
+Using BUTTON_ROOT consants didn't work for me (even though my phone is rooted), so I used MEDIA_BUTTON constants it it worked great. 
+ * left center button = pause/play - 
+ `3D 11 00 80 C8 | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_PLAY_PAUSE | `
+ * left up button = next track - 
+ `3D 11 20 00 9B | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_NEXT | `
+ * left down button = previous track - 
+ `3D 11 10 00 5A | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_PREVIOUS | `
+ * right center button = I had errors trying to configure this (maybe I didn't understand the syntax.) a single tap and a double tap noth stop media - 
+ `3D 11 00 02 D4 | false | 120 | 30 | 100 | 300 | *MEDIA_BUTTON=KEYCODE_MEDIA_STOP | *MEDIA_BUTTON=KEYCODE_MEDIA_STOP`
