@@ -6,7 +6,7 @@
 Please edit this wiki page to add you own successful configuration...
 
 
-## 2003 Jeep Grand Cherokee
+## 2003 Jeep Grand Cherokee ([theksmith](https://github.com/theksmith/))
 
 * **Use:** I use the factory steering wheel mounted stereo buttons to control a XOOM tablet configured as a carputer (completely replaced the factory head unit). [More details here...](http://www.mp3car.com/worklogs/155150-motorola-xoom-2003-jeep-grand-cherokee-4x4.html)
 
@@ -28,7 +28,7 @@ Please edit this wiki page to add you own successful configuration...
  * right down button = volume decrease - 
  `3D 11 02 00 76 | false | 120 | 60 | 0 | 0 | *VOLUME=DOWN | `
 
-## 2001 Chrysler 300m
+## 2001 Chrysler 300m ([nokes](https://github.com/nokes/))
 
 * **Use:** I use the factory steering wheel mounted controls to control my LG Optimus L5 running stock Android 4.1.2 as a media player.
 
