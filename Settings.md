@@ -87,7 +87,7 @@ The idea behind the next few **Group Time** values is that bus messages often re
 
  * `*INTENT=` - Sends a basic implicit intent. This is often used for things like "call this number" or "open this URL". The Android system will respond with the appropriate app or an app-chooser dialog. Specify which intent after the equal sign as the _value_ of any [Android ACTION_* constant](http://developer.android.com/reference/android/content/Intent.html). Optionally specify URI data to pass with the intent by appending a double asterisk `**` and then the data. Example: `*INTENT=android.intent.action.VIEW**http://google.com`
 
- * `*LAST_APP` - Added in v0.9, will attempt to switch to most recent app other than what is showing (like ALT+TAB shortcut on a PC). Currently only works is versions of Android prior to Lollipop! EXAMPLE = `*LAST_APP`
+ * `*LAST_APP` - Added in v0.9, will attempt to switch to most recent app other than what is showing (like ALT+TAB shortcut on a PC). Currently only works in versions of Android prior to Lollipop! Example: `*LAST_APP`
 
  * `*TASKER=` - Attempts to execute a [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) task. Specify the task name after the equal sign. Optionally specify an additional value to pass to the task by appending a double asterisk `**` and then the value. You can specify as many values as needed by adding more double asterisks `**` and values. Within the Tasker task the values will appear as local variables %par1, %par2, etc. Example: `*TASKER=Play a playlist**Dubstep Mixes**004`
 
