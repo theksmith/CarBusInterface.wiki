@@ -32,7 +32,7 @@ Please edit this wiki page to add you own successful configuration...
 * **OBD2 Interface Startup Commands:** I just used the default settings, which I assume was node ID 11 - `ATWS; ATL0; ATE0; ATS1; ATH1; ATSP2; ATMR11;`
 
 * **Car Interface Monitors:**
-Using BUTTON_ROOT constants didn't work for me (even though my phone is rooted), so I used MEDIA_BUTTON constants instead. 
+Using BUTTON_ROOT constants didn't work for me (even with my Rooted LG), so I used MEDIA_BUTTON constants instead. 
  * left center button = pause/play: `3D 11 00 80 C8 | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_PLAY_PAUSE | `
  * left up button = next track: `3D 11 20 00 9B | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_NEXT | `
  * left down button = previous track: `3D 11 10 00 5A | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_PREVIOUS | `
