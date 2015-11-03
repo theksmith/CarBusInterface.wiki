@@ -25,7 +25,6 @@ Please edit this wiki page to add you own successful configuration...
 ## 2001 Chrysler 300m ([nokes](https://github.com/nokes/))
 
 * **Use:** I use the factory steering wheel mounted controls to control my LG Optimus L5 running stock Android 4.1.2 as a media player.
-
 (UPDATE: Also works with Moto G 2nd Generation)
 
 * **Physical Connection:** Just on the factory OBD2 port using an inexpensive Bluetooth OBD2 dongle.
