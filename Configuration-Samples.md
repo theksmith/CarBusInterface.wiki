@@ -36,4 +36,4 @@ Using BUTTON_ROOT constants didn't work for me (even with my Rooted LG), so I us
  * left center button = pause/play: `3D 11 00 80 C8 | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_PLAY_PAUSE | `
  * left up button = next track: `3D 11 20 00 9B | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_NEXT | `
  * left down button = previous track: `3D 11 10 00 5A | false | 120 | 60 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_PREVIOUS | `
- * right center button = I had errors trying to configure this (maybe I didn't understand the syntax.) a single tap and a double tap both stop media: `3D 11 00 02 D4 | false | 120 | 30 | 100 | 300 | *MEDIA_BUTTON=KEYCODE_MEDIA_STOP | *MEDIA_BUTTON=KEYCODE_MEDIA_STOP`
+ * right center button = I had errors trying to configure this (maybe I didn't understand the syntax.) a single tap and a double tap both stop media: `3D 11 00 02 D4 | false | 120 | 30 | 0 | 0 | *MEDIA_BUTTON=KEYCODE_MEDIA_PAUSE | `
