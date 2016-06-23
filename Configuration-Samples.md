@@ -43,7 +43,7 @@ Using BUTTON_ROOT constants didn't work for me (even with my Rooted LG), so I us
 
 * **Use:** I use a 12 button multi-function steering wheel swapped in from a mk6 GLI to control a Nexus 7 2013 tablet powered by Timur's Kernal (LP 5.1.1) which has completely replaced the factory head unit.
 
-* **Physical Connection:** Arduino Nano (ATmega328, CH340) with MCP2515 CanBus, HC-06 bluetooth and ESP8266 WiFi modules. CanBus is obtained from behind the radio, on the infotainment bus, and filtered to only monitor canbus ID `5C1` and returns the raw hex, over bluetooth, for all messages associated with that ID. Side Note: I'm hoping to figure out a way to alter the code for choosing bluetooth or usb monitoring for reduce latency and increased audience.
+* **Physical Connection:** Arduino Nano (ATmega328, CH340) with MCP2515 CanBus, HC-06 bluetooth and ESP8266 WiFi modules. CanBus is obtained from behind the radio, on the infotainment bus, and filtered to only monitor canbus ID `5C1` and returns the raw hex, over bluetooth, for all messages associated with that ID. Side Note: I'm hoping to figure out a way to alter the code for choosing bluetooth or usb monitoring for reduced latency and increased audience.
 
 * **Startup Commands:** Since the arduino takes care of filtering messages on the ID `5C1`, the only startup command sent to the arduino from the app is `AT;`. The response is: `OK\r\n` from the arduino. I also hacked up the source code to monitor for 12 buttons instead of 10 and named each one to their corresponding picture.
 
