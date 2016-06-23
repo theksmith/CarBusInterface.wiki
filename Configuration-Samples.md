@@ -45,7 +45,7 @@ Using BUTTON_ROOT constants didn't work for me (even with my Rooted LG), so I us
 
 * **Physical Connection:** Arduino Nano (ATmega328, CH340) with MCP2515 CanBus, HC-06 bluetooth and ESP8266 WiFi modules. CanBus is obtained from behind the radio, on the infotainment bus, and filtered to only monitor canbus ID `5C1` and returns the raw hex, over bluetooth, for all messages associated with that ID. Which also keeps the factory diagnostic port open. Side Note: I'm hoping to figure out a way to alter the code for choosing bluetooth or usb monitoring for reduce latency and increased audience.
 
-* **Startup Commands:** Since the arduino takes care of filtering messages on the ID `5C1`, the only startup command sent to the arduino from the app is `AT;`. The response is: `OK\r\n` from the arduino.`I also hacked up the source code to monitor for 12 buttons instead of 10 and named each one to their corresponding picture.
+* **Startup Commands:** Since the arduino takes care of filtering messages on the ID `5C1`, the only startup command sent to the arduino from the app is `AT;`. The response is: `OK\r\n` from the arduino. I also hacked up the source code to monitor for 12 buttons instead of 10 and named each one to their corresponding picture.
 
 * **Car Interface Monitors:** 
 * Phone button (left controls) = play/pause, long press = open spotify and current song: `1a 00 00 60 | false | 200 | 50 | 300 | 301 | *BUTTON_ROOT=KEYCODE_MEDIA_PLAY_PAUSE | su -c am start com.spotify.music; sleep 1; su -c input tap 300 1000`
