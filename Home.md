@@ -12,9 +12,9 @@ Note: This is not an OBD2 "code reader" type application. An OBD-II dongle is us
 EVERYTHING INCLUDED IN THIS REPOSITORY IS FOR INFORMATION PURPOSES ONLY. THOSE INVOLVED IN THE PROJECT ARE NOT RESPONSIBLE FOR ANY DAMAGE TO VEHICLES, DEVICES, OR PEOPLE. DO NOT ATTEMPT ANYTHING MENTIONED HERE UNLESS YOU KNOW WHAT YOU ARE DOING!
 
 
-## How Does it Work?
+## Как это работает??
 
-* You connect a bluetooth ELM327 based OBD2 adapter to your vehicle. This could be on the factory diagnostic port or may require custom wiring depending on the vehicle.
+* Вы подключаете к своему автомобилю адаптер OBD2 на базе Bluetooth ELM327. Это может быть заводской диагностический порт или может потребоваться специальная проводка в зависимости от автомобиля.
 
 * When the app launches it sends the startup (configuration) commands you have specified to the bluetooth adapter. The final command must be one that tells the adapter to "listen" to the vehicle's bus in some manner.
 
